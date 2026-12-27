@@ -1,0 +1,141 @@
+﻿<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RAUMWERK – Malerei & Raumgestaltung</title>
+  <meta name="description" content="RAUMWERK verbindet Malerarbeiten, Wandgestaltung und Renovierung mit dekorativen Oberflächen. Entdecke Räume mit Charakter.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RAUMWERK – Räume neu erleben.">
+  <meta property="og:description" content="Entdecke, wie Tannengrün, Terrakotta und Salbei die Wirkung eines Raums verändern.">
+  <meta property="og:image" content="assets/raumwerk-social.jpg">
+  <meta property="og:image:alt" content="Dunkelgrüne Wand und helle Eichenbank mit dem Schriftzug Räume neu erleben">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f5f3ed">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "RAUMWERK – Malerei & Raumgestaltung",
+    "inLanguage": "de",
+    "description": "Malerei, Farbberatung und individuelle Wandgestaltung",
+    "about": [
+      {"@type": "Service", "name": "Malerarbeiten"},
+      {"@type": "Service", "name": "Wandgestaltung"},
+      {"@type": "Service", "name": "Renovierung"},
+      {"@type": "Service", "name": "Dekorative Beschichtungen"}
+    ]
+  }
+  </script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header" id="start">
+    <a class="brand" href="#start" aria-label="RAUMWERK – Start"><span class="brand-mark" aria-hidden="true"></span><span>RAUMWERK<small>MALEREI & RAUMGESTALTUNG</small></span></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a><a href="#projekte">Projekte</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="button button-dark header-action" href="#anfrage">Projekt anfragen <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="inhalt">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-frame">
+        <div class="room-fallback" aria-hidden="true"><div class="fallback-paint"></div></div>
+        <canvas id="room" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <p class="eyebrow hero-label"><span></span> MALEREI & RAUMGESTALTUNG</p>
+          <h1 id="hero-title">Räume neu<br>erleben.</h1>
+          <p class="hero-description">Farbe verändert, wie sich ein Raum anfühlt.</p>
+          <a class="button button-light" href="#anfrage">Projekt anfragen <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="palette" role="group" aria-label="Wandfarbe wählen" hidden>
+          <button type="button" aria-label="Tannengrün" aria-pressed="true" data-color="#213527"></button>
+          <button type="button" aria-label="Terrakotta" aria-pressed="false" data-color="#994e35"></button>
+          <button type="button" aria-label="Olivgrün" aria-pressed="false" data-color="#525c39"></button>
+          <output>Tannengrün</output>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="leistungen">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> WAS WIR TUN</p><h2>Farbe. Fläche.<br><em>Veränderung.</em></h2></div>
+        <p>Vom ersten Anstrich bis zur fertigen Oberfläche. Wir denken Farbe, Material und Licht zusammen.</p>
+      </div>
+      <div class="workshop">
+        <figure class="finish">
+          <img src="assets/lounge.jpg" alt="Raumstudie mit grüner Kalkwand, hellem Sessel und Terrakottabogen">
+          <canvas id="scraper" aria-hidden="true"></canvas>
+          <figcaption>Raumstudie · Tannengrün &amp; Terrakotta</figcaption>
+        </figure>
+        <div class="service-grid">
+        <article class="service"><div class="swatch swatch-green" aria-hidden="true"><i></i><i></i><i></i></div><h3>Malerarbeiten</h3><p>Saubere Anstriche für Wände, Decken und Holz. Abgestimmt auf Untergrund, Licht und Nutzung.</p></article>
+        <article class="service"><div class="swatch swatch-clay" aria-hidden="true"><i></i><i></i><i></i></div><h3>Wandgestaltung</h3><p>Farbkonzepte und Akzentwände, die den Charakter eines Raums herausarbeiten.</p></article>
+        <article class="service"><div class="swatch swatch-sand" aria-hidden="true"><i></i><i></i><i></i></div><h3>Renovierung</h3><p>Wir bereiten Oberflächen vor, bessern Schäden aus und geben bestehenden Räumen einen frischen Anstrich.</p></article>
+        <article class="service"><div class="swatch swatch-stone" aria-hidden="true"><i></i><i></i><i></i></div><h3>Dekorative Beschichtungen</h3><p>Matte Kalkoptik und strukturierte Spachteloberflächen bringen Tiefe und Struktur an die Wand.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projekte">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> RAUMSTUDIEN</p><h2>Farbe im <em>Raum.</em></h2></div>
+        <p>Drei digital gestaltete Beispiele zeigen, wie Farbe und Oberflächen einen Raum prägen.</p>
+      </div>
+      <div class="project-grid">
+        <figure id="tannengruen">
+          <img src="assets/tannengruen.jpg" alt="Dunkelgrüne Kalkwand mit Eichenbank und heller Vase" loading="lazy" decoding="async" width="660" height="692">
+          <figcaption><span class="project-type">KALKOPTIK</span><h3>Rückzug in Tannengrün</h3><p>Eine dunkelgrüne Kalkwand fängt seitliches Licht ein. Helle Eiche setzt einen warmen Akzent.</p></figcaption>
+        </figure>
+        <figure id="terracotta">
+          <img src="assets/terracotta.jpg" alt="Terrakottafarbener Putz mit Rundbogen und Travertin" loading="lazy" decoding="async" width="660" height="692">
+          <figcaption><span class="project-type">WANDGESTALTUNG</span><h3>Warme Erde</h3><p>Terrakotta zieht sich über Wand und Rundbogen. Travertin bringt eine kühlere Textur ins Spiel.</p></figcaption>
+        </figure>
+        <figure id="salbei">
+          <img src="assets/salbei.jpg" alt="Essbereich mit heller Eiche und Wandvertäfelung in Salbeigrün" loading="lazy" decoding="async" width="660" height="692">
+          <figcaption><span class="project-type">FARBKONZEPT</span><h3>Ein Morgen in Salbei</h3><p>Salbeigrüne Vertäfelung gibt dem Essbereich einen Rahmen. Helle Wände halten ihn luftig.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section reviews" id="stimmen">
+      <div><p class="eyebrow"><span></span> KUNDENSTIMMEN</p><h2>Erfahrungen<br><em>mit RAUMWERK.</em></h2></div>
+      <p>Wie wirkt die neue Farbe morgens, wenn das erste Licht ins Zimmer fällt? Und wie fühlt sich der Raum am Abend an? Wir freuen uns auf deine Eindrücke nach dem Einzug.</p>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div><p class="eyebrow"><span></span> GUT ZU WISSEN</p><h2>Häufige<br><em>Fragen.</em></h2></div>
+      <div class="questions">
+        <details><summary>Wie läuft ein Projekt ab?</summary><p>Nach der Anfrage klären wir den Umfang und deine Wünsche. Danach folgen Farb- und Materialauswahl, ein Angebot und die Terminplanung.</p></details>
+        <details><summary>Kann ich mich bei der Farbwahl beraten lassen?</summary><p>Ja. Wir stimmen Farbmuster auf Licht, Boden und Einrichtung ab. Am besten beurteilst du die Muster direkt im Raum zu verschiedenen Tageszeiten.</p></details>
+        <details><summary>Übernehmt ihr auch einzelne Räume?</summary><p>Ja. Vom neuen Anstrich im Schlafzimmer bis zur Neugestaltung mehrerer Räume richtet sich der Umfang nach deinem Vorhaben.</p></details>
+        <details><summary>Was sollte ich vor dem Streichen vorbereiten?</summary><p>Räume persönliche Gegenstände und empfindliche Stücke aus dem Arbeitsbereich. Was mit Möbeln und Abdeckungen passiert, besprechen wir vorab.</p></details>
+        <details><summary>Wann bekomme ich eine Rückmeldung?</summary><p>Während der Geschäftszeiten antworten wir innerhalb von drei Stunden. Schreib uns gern schon, um welchen Raum es geht und wann du starten möchtest.</p></details>
+      </div>
+    </section>
+
+    <section class="contact" id="anfrage">
+      <div class="contact-inner">
+        <div class="contact-copy"><p class="eyebrow"><span></span> DEIN PROJEKT</p><h2>Platz für<br><em>Veränderung.</em></h2><p>Erzähl uns, welchen Raum du verändern möchtest.</p><p class="response"><span aria-hidden="true">◷</span> Antwort innerhalb von 3 Stunden zu Geschäftszeiten</p><canvas id="paint-studio" aria-hidden="true" hidden></canvas></div>
+        <form action="danke.html" method="get" id="project-form">
+          <p class="form-note" id="form-note">Deine Angaben bleiben auf diesem Gerät. Der Versand ist deaktiviert.</p>
+          <label for="name">Name</label><input id="name" autocomplete="name" required placeholder="Dein Name" aria-describedby="form-note">
+          <label for="email">E-Mail</label><input id="email" type="email" autocomplete="email" required placeholder="name@beispiel.de">
+          <label for="message">Was hast du vor?</label><textarea id="message" rows="3" required placeholder="Ein paar Worte zu deinem Projekt"></textarea>
+          <button class="button button-dark" type="submit">Projekt anfragen <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section location" id="anfahrt">
+      <div><p class="eyebrow"><span></span> ANFAHRT</p><h2>Vor Ort.</h2><p>Für die Farbberatung sehen wir uns die Wände am liebsten direkt bei dir an. So können wir die Muster im Licht deines Raums vergleichen.</p><p>Für den Beispielweg auf der Karte verlässt du den Berliner Hauptbahnhof am Washingtonplatz und gehst in Richtung Spree.</p></div>
+      <figure class="map"><img src="assets/anfahrt.svg" alt="Schematische Karte vom Berliner Hauptbahnhof zum Washingtonplatz und weiter zur Spree" width="640" height="320" loading="lazy"><figcaption>Schematische Beispielkarte · Berlin Hauptbahnhof</figcaption></figure>
+    </section>
+  </main>
+  <footer class="footer"><div><a class="brand" href="#start" aria-label="RAUMWERK – Zum Seitenanfang"><span class="brand-mark" aria-hidden="true"></span><span>RAUMWERK<small>MALEREI & RAUMGESTALTUNG</small></span></a><p>Portfolio-Konzept für Malerei & Raumgestaltung</p></div><nav aria-label="Fußnavigation"><a href="#projekte">Projekte</a><a href="#anfahrt">Anfahrt</a><a href="datenschutz.html">Datenschutz</a><a href="#start">Nach oben ↑</a></nav></footer>
+  <a class="button button-dark mobile-action" href="#anfrage">Projekt anfragen <span aria-hidden="true">↗</span></a>
+</body>
+</html>

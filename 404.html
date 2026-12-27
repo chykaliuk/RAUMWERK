@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seite nicht gefunden | RAUMWERK</title>
+  <meta name="description" content="Die gesuchte RAUMWERK-Seite ist nicht verfügbar. Auf der Startseite findest du Leistungen, Raumstudien und das Anfrageformular.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="/RAUMWERK/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/RAUMWERK/style.css">
+  <script>
+    if (location.protocol === "file:") {
+      for (const link of document.querySelectorAll("link")) link.href = link.getAttribute("href").slice('/RAUMWERK/'.length);
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="/RAUMWERK/"><span class="brand-mark" aria-hidden="true"></span><span>RAUMWERK<small>MALEREI & RAUMGESTALTUNG</small></span></a></header>
+  <main class="section utility">
+    <nav class="breadcrumbs" aria-label="Brotkrumennavigation"><a href="/RAUMWERK/">Start</a><span aria-hidden="true">/</span><span aria-current="page">Seite nicht gefunden</span></nav>
+    <p class="eyebrow"><span></span> FEHLER 404</p>
+    <h1>Seite nicht gefunden.</h1>
+    <p>Die gewünschte Seite ist hier nicht verfügbar. Auf der Startseite findest du unsere Leistungen und Raumstudien.</p>
+    <a class="button button-dark" href="/RAUMWERK/">Zur Startseite <span aria-hidden="true">↗</span></a>
+  </main>
+  <footer class="footer"><p>RAUMWERK · Portfolio-Konzept</p><nav aria-label="Fußnavigation"><a href="/RAUMWERK/#projekte">Projekte</a><a href="/RAUMWERK/datenschutz.html">Datenschutz</a></nav></footer>
+  <script>
+    if (location.protocol === "file:") {
+      for (const link of document.querySelectorAll('a[href^="/RAUMWERK/"]')) {
+        const path = link.getAttribute("href").slice('/RAUMWERK/'.length);
+        link.href = path.startsWith("#") || !path ? "index.html" + path : path;
+      }
+    }
+  </script>
+</body>
+</html>
+
