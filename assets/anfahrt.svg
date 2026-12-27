@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320">
   <rect width="640" height="320" fill="#e8e5d7"/>
-  <path d="M0 259Q135 193 269 247T640 248V320H0Z" fill="#a5bdb0"/>
+  <path d="M0 259Q135 193 269 247T640 248V320H0Z" fill="#d2d7bf"/>
   <path d="M-20 89 660 52M-15 142l670-54M167-20l36 263M445-20l-28 251M544-20l-40 239M-12 218q132-34 233-13t211 34q92 6 219-37" fill="none" stroke="#faf7ec" stroke-width="16"/>
   <path d="m63 5 9 58 86-5-7-58m79 150 8 44 31 8 24-19-2-42m182-30-13 80 37 6 13-84m53 3-16 74 75-20-4-60" fill="#d2d7bf"/>
   <path d="M249 75l123-7 5 36-123 10Z" fill="#798d72"/>
-  <path d="m314 97 5 61 19 48 53 24" fill="none" stroke="#35563e" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 8"/>
-  <g fill="#25392c" stroke="#f5f3ed" stroke-width="3"><circle cx="314" cy="97" r="8"/><circle cx="391" cy="230" r="8"/></g>
-  <g fill="#25392c" font-family="Arial,sans-serif" font-size="16"><text x="231" y="52">Berlin Hauptbahnhof</text><text x="338" y="162">Washingtonplatz</text><text x="408" y="267">Spree</text></g>
+  <path d="M320 168c-7-10-19-22-19-34a19 19 0 0 1 38 0c0 12-12 24-19 34z" fill="#35563e" stroke="#f5f3ed" stroke-width="3"/>
+  <circle cx="320" cy="133" r="5" fill="#f5f3ed"/>
+  <rect x="353" y="116" width="145" height="35" rx="8" fill="#faf7ec"/>
+  <text x="365" y="139" fill="#25392c" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Neumünster</text>
 </svg>

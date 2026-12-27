@@ -1,4 +1,4 @@
-﻿@font-face{font-family:DM Sans;src:url(assets/dm-sans.woff2) format("woff2");font-style:normal;font-weight:100 1000;font-display:swap}
+@font-face{font-family:DM Sans;src:url(assets/dm-sans.woff2) format("woff2");font-style:normal;font-weight:100 1000;font-display:swap}
 @font-face{font-family:Instrument Serif;src:url(assets/instrument.woff2) format("woff2");font-style:normal;font-display:swap}
 @font-face{font-family:Instrument Serif;src:url(assets/instrument-italic.woff2) format("woff2");font-style:italic;font-display:swap}
 :root{color-scheme:light;--paper:#f6f1e7;--clay:#a64e32;--ink:#212a22;--muted:#525b4f;--green:#213527;--line:#d6d7ca;--page:clamp(20px,4.4vw,86px);--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
@@ -99,6 +99,10 @@ h2 em{font-weight:400;color:var(--clay)}
 .map figcaption{font-size:.78rem;color:var(--muted);margin-top:7px}
 .footer{border-top:1px solid var(--line);padding-block:30px}
 .footer p{font-size:.8rem;color:var(--muted);margin-top:12px}
+.footer{flex-wrap:wrap}
+.footer-contact{display:grid;gap:4px;font-size:.875rem;font-style:normal;color:var(--muted)}
+.footer nav{flex-wrap:wrap}
+.location p a{text-decoration:underline;text-underline-offset:4px}
 .mobile-action{display:none}
 .utility{min-height:66svh}
 .breadcrumbs{font-size:.83rem;color:var(--muted);display:flex;gap:10px;margin-bottom:clamp(34px,6vw,80px)}
